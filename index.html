@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathamesh Pulkanthwar – Game Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen w-full bg-neutral-950 text-neutral-100">
+  <!-- Nav -->
+  <header class="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-neutral-950/70 border-b border-white/5">
+    <nav class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="text-xl font-black tracking-tight">PP • Game Dev</a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#projects" class="opacity-80 hover:opacity-100">Projects</a>
+        <a href="#skills" class="opacity-80 hover:opacity-100">Skills</a>
+        <a href="#experience" class="opacity-80 hover:opacity-100">Experience</a>
+        <a href="#contact" class="opacity-80 hover:opacity-100">Contact</a>
+        <a href="#resume" class="rounded-xl bg-white text-neutral-900 px-3 py-1.5 font-semibold hover:shadow-lg">Download CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="mx-auto max-w-6xl px-4 pt-16 pb-10 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs mb-4">
+        <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Open to Work • Unity Game Developer
+      </div>
+      <h1 class="text-4xl md:text-6xl font-black leading-tight">
+        Building fun, responsive <span class="text-emerald-400">gameplay</span> for PC & Mobile
+      </h1>
+      <p class="mt-4 text-neutral-300 max-w-prose">
+        I’m Prathamesh Pulkanthwar, a Unity/Unreal developer focused on crisp controls, readable feedback, and scalable systems. I love jams, rapid prototyping, and turning ideas into playable experiences fast.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="#projects" class="rounded-2xl bg-emerald-500 px-5 py-3 font-semibold text-neutral-950 hover:opacity-90">View Projects</a>
+        <a href="#contact" class="rounded-2xl border border-white/10 px-5 py-3 font-semibold hover:bg-white/5">Get in Touch</a>
+      </div>
+      <ul class="mt-8 flex flex-wrap gap-4 text-sm text-neutral-400">
+        <li>Unity • C# • Cinemachine • Input System</li>
+        <li>URP/HDRP • Shader Graph • VFX Graph</li>
+        <li>NavMesh • A* • Behavior Trees</li>
+      </ul>
+    </div>
+    <div class="relative">
+      <div class="aspect-video rounded-2xl bg-gradient-to-br from-emerald-500/20 via-transparent to-cyan-500/20 border border-white/10 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?q=80&w=1600&auto=format&fit=crop" alt="Game dev workspace" class="h-full w-full object-cover opacity-80">
+      </div>
+      <div class="absolute -bottom-4 -right-4 rounded-2xl bg-neutral-900 border border-white/10 px-4 py-3 shadow-xl">
+        <p class="text-xs text-neutral-400">Current focus</p>
+        <p class="font-semibold">Third‑Person Systems & Tools</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="mx-auto max-w-6xl px-4 py-14">
+    <div class="flex items-end justify-between mb-6">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Featured Projects</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="#" class="group rounded-2xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1600&auto=format&fit=crop" alt="Gravity Runner" class="h-full w-full object-cover group-hover:scale-[1.02] transition">
+        </div>
+        <div class="p-4">
+          <h3 class="font-bold text-lg">Gravity Runner (3D)</h3>
+          <p class="text-sm text-neutral-300 mt-1">Parkour movement system with sprint, slide, wall-run, and mantling.</p>
+          <div class="mt-3 flex flex-wrap gap-2 text-xs text-neutral-300">
+            <span class="rounded-full border border-white/10 bg-neutral-900/50 px-2 py-1">Unity</span>
+            <span class="rounded-full border border-white/10 bg-neutral-900/50 px-2 py-1">C#</span>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="group rounded-2xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1600&auto=format&fit=crop" alt="Stealth Heist" class="h-full w-full object-cover group-hover:scale-[1.02] transition">
+        </div>
+        <div class="p-4">
+          <h3 class="font-bold text-lg">Stealth Heist (Jam)</h3>
+          <p class="text-sm text-neutral-300 mt-1">Top‑down stealth prototype made for a 48h jam; dynamic vision cones & noise.</p>
+          <div class="mt-3 flex flex-wrap gap-2 text-xs text-neutral-300">
+            <span class="rounded-full border border-white/10 bg-neutral-900/50 px-2 py-1">Unity</span>
+            <span class="rounded-full border border-white/10 bg-neutral-900/50 px-2 py-1">Cinemachine</span>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="group rounded-2xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1531853121101-cb39bb0e8472?q=80&w=1600&auto=format&fit=crop" alt="Truck Delivery Sim" class="h-full w-full object-cover group-hover:scale-[1.02] transition">
+        </div>
+        <div class="p-4">
+          <h3 class="font-bold text-lg">Truck Delivery Sim</h3>
+          <p class="text-sm text-neutral-300 mt-1">Physics‑driven cargo system; shifting load and time‑based scoring.</p>
+          <div class="mt-3 flex flex-wrap gap-2 text-xs text-neutral-300">
+            <span class="rounded-full border border-white/10 bg-neutral-900/50 px-2 py-1">Unity</span>
+            <span class="rounded-full border border-white/10 bg-neutral-900/50 px-2 py-1">C#</span>
+            <span class="rounded-full border border-white/10 bg-neutral-900/50 px-2 py-1">NVIDIA PhysX</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="mx-auto max-w-6xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-6">Skills</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-4 flex items-center justify-between">
+        <span>Unity (URP/HDRP)</span><span class="text-xs text-neutral-400">★ ★ ★ ★ ☆</span>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-4 flex items-center justify-between">
+        <span>C# Gameplay</span><span class="text-xs text-neutral-400">★ ★ ★ ★ ☆</span>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-4 flex items-center justify-between">
+        <span>AI (FSM/BT/NavMesh)</span><span class="text-xs text-neutral-400">★ ★ ★ ☆ ☆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="mx-auto max-w-6xl px-4 py-14">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-6">Experience</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+        <h3 class="font-bold">Unity Game Developer • Freelance</h3>
+        <p class="text-sm text-neutral-400">2024 — Present</p>
+        <ul class="mt-3 list-disc pl-5 space-y-2 text-neutral-300 text-sm">
+          <li>Built modular character controller (run, jump, dash, wall‑slide).</li>
+          <li>Designed ScriptableObject‑based item & ability systems.</li>
+          <li>Optimized draw calls and GC to hit 60 FPS on mid‑range Android.</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+        <h3 class="font-bold">Game Jam Participant • Various</h3>
+        <p class="text-sm text-neutral-400">2024 — 2025</p>
+        <ul class="mt-3 list-disc pl-5 space-y-2 text-neutral-300 text-sm">
+          <li>Shipped multiple jam games aligned with themes like “Theft” & “Everything Falls Apart”.</li>
+          <li>Focused on readable feedback, juicy feel, and quick iteration.</li>
+          <li>Team ranked Top‑20 in a local jam; handled gameplay & integration.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="mx-auto max-w-6xl px-4 py-16">
+    <div class="rounded-2xl border border-white/10 bg-white/5 p-6 md:p-8">
+      <div class="grid md:grid-cols-2 gap-8 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold">Let’s build something!</h2>
+          <p class="text-neutral-300 mt-2">Available for internships, freelance, or full‑time roles. Based in India; comfortable with remote.</p>
+          <ul class="mt-6 space-y-2 text-sm text-neutral-300">
+            <li><strong>Email:</strong> you@example.com</li>
+            <li><strong>Github:</strong> github.com/your‑handle</li>
+            <li><strong>Itch:</strong> prathamesh.itch.io</li>
+            <li><strong>LinkedIn:</strong> linkedin.com/in/your‑handle</li>
+          </ul>
+        </div>
+        <form class="space-y-4">
+          <div>
+            <label class="text-sm">Your Name</label>
+            <input class="mt-1 w-full rounded-xl bg-neutral-900 border border-white/10 px-3 py-2 outline-none focus:border-emerald-400" placeholder="Enter your name">
+          </div>
+          <div>
+            <label class="text-sm">Email</label>
+            <input type="email" class="mt-1 w-full rounded-xl bg-neutral-900 border border-white/10 px-3 py-2 outline-none focus:border-emerald-400" placeholder="you@example.com">
+          </div>
+          <div>
+            <label class="text-sm">Message</label>
+            <textarea rows="4" class="mt-1 w-full rounded-xl bg-neutral-900 border border-white/10 px-3 py-2 outline-none focus:border-emerald-400" placeholder="Tell me about your project"></textarea>
+          </div>
+          <button type="button" class="w-full rounded-2xl bg-emerald-500 px-5 py-3 font-semibold text-neutral-950 hover:opacity-90">Send Message</button>
+          <p class="text-xs text-neutral-400">This demo form is non‑functional. Connect it to EmailJS, Formspree, or your own backend.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5">
+    <div class="mx-auto max-w-6xl px-4 py-8 text-sm text-neutral-400 flex flex-col md:flex-row items-center justify-between gap-3">
+      <p>© <script>document.write(new Date().getFullYear())</script> Prathamesh Pulkanthwar. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="hover:text-emerald-400">Twitter</a>
+        <a href="#" class="hover:text-emerald-400">GitHub</a>
+        <a href="#" class="hover:text-emerald-400">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
